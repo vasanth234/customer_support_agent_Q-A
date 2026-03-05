@@ -1,0 +1,11 @@
+Ticket #101:
+Issue: User cannot log in.
+Solution: Guided user through "Forgot Password" process. Issue resolved.
+
+Ticket #102:
+Issue: Device not connecting to Wi-Fi.
+Solution: Instructed user to reset router and re-enter network credentials.
+
+Ticket #103:
+Issue: Warranty claim for defective Product X.
+Solution: Verified purchase date and initiated warranty replacement.

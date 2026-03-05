@@ -1,0 +1,14 @@
+Product X User Manual:
+
+1. Setup:
+   - Unbox the device carefully.
+   - Connect it to a power source.
+   - Turn it on by pressing the power button for 3 seconds.
+
+2. Troubleshooting:
+   - If the device does not turn on, check the power cable.
+   - If the device is unresponsive, perform a reset by holding the power button for 10 seconds.
+
+3. Connectivity:
+   - Connect to Wi-Fi via Settings > Network.
+   - Ensure the firmware is updated to the latest version.
